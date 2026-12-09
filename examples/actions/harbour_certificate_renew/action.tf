@@ -6,7 +6,7 @@
 # constraint: Terraform older than 1.14 rejects any configuration that
 # contains an `action` block.
 terraform {
-  required_version = ">= 1.14"
+  required_version = ">= 1.14, < 2.0"
 }
 
 resource "harbour_certificate" "api" {
